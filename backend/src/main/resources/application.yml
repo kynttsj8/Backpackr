@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: Backpackr API
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/backpackr_db
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        "[format_sql]": true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
